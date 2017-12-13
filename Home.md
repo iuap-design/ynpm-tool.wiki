@@ -11,6 +11,7 @@ npm设置账户不能明文，所以给到的user:pass需要转为base64.
 $ echo -n 'onvno:onvnoPass' | openssl base64
 输出：b252bm86b252bm9QYXNz
 
+$ npm cofnig set email=you@example.com
 $ npm config set _auth=b252bm86b252bm9QYXNz
 
 ```
@@ -30,5 +31,6 @@ b252bm86b252bm9QYXNz
 -----END CERTIFICATE-----
 
 # 设置
+$ npm cofnig set email=you@example.com
 $ npm config set _auth=b252bm86b252bm9QYXNz
 ```
